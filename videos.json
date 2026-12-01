@@ -1567,6 +1567,25 @@
       "description": "A Halloween short about fear, appearances and compassion, built around a menacing clown and shot like a low-key indie horror film: wood-panelled hallways, practical lamplight, shallow focus. Made with generative AI as a Dreamina creator collaboration.",
       "source": "https://www.youtube.com/watch?v=z10z_lGcyks",
       "views": 18546
+    },
+    {
+      "id": "then-came-the-rot-aethernal",
+      "youtubeId": "31-p_UcMgOs",
+      "title": "Then Came The Rot | The Aethernal Act II",
+      "director": "Aethernal Pictures",
+      "tool": "Dreamina",
+      "date": "2026-11-22",
+      "categories": [
+        "Narrative",
+        "Worldbuilding",
+        "VFX",
+        "Aesthetics / Art"
+      ],
+      "highlight": "Dark fantasy · 4K · Act II",
+      "description": "Second act of The Aethernal. A remote village goes about its daily toil until a spreading rot brings monstrous abominations to its doorstep, and an ordinary morning turns into a fight for survival. Dark fantasy shot in 4K, made with Dreamina.",
+      "source": "https://www.youtube.com/watch?v=31-p_UcMgOs",
+      "views": 4389005,
+      "scifiFantasy": true
     }
   ]
 }
