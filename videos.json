@@ -1650,7 +1650,7 @@
       "youtubeId": "rxEnjG6GjfM",
       "scifiFantasy": true,
       "title": "The Twin Earth",
-      "director": "Jaiostudios",
+      "director": "Jacopo Zanetti (Jaiostudios)",
       "tool": "Kling",
       "date": "2025-11-18",
       "categories": [
@@ -1661,13 +1661,33 @@
       "highlight": "Best Sci-Fi Film · Chroma Awards",
       "awards": [
         {
-          "label": "Chroma Awards · Best Sci-Fi Film + Sponsor Award",
-          "url": "https://www.youtube.com/watch?v=rxEnjG6GjfM"
+          "label": "Chroma Awards · Best Sci-Fi Film + Sponsor Award"
         }
       ],
       "description": "Sci-fi AI animation that won Best Sci-Fi Film and a Sponsor Award at the Chroma Awards. Clips made 100% with Kling from Midjourney frames, upscaled to 4K with Topaz, ElevenLabs voiceover, graded and edited in DaVinci Resolve.",
       "source": "https://www.youtube.com/watch?v=rxEnjG6GjfM",
       "views": 3644
+    },
+    {
+      "id": "whats-the-job-zanetti",
+      "youtubeId": "h4vhk7bvnnM",
+      "title": "What's the Job?",
+      "director": "Jacopo Zanetti (Jaiostudios)",
+      "date": "2026-10-27",
+      "categories": [
+        "Narrative",
+        "Aesthetics / Art",
+        "Photorealism"
+      ],
+      "highlight": "Best Visual · Astana AI Film Festival 2026",
+      "awards": [
+        {
+          "label": "Astana AI Film Festival 2026 · Best Visual Award"
+        }
+      ],
+      "description": "A surreal comedy fable about a world that keeps you waiting to be handed a role, until you realise you are the one who has to pick it. Written and directed by Jacopo Zanetti; edit, colour and sound design in DaVinci Resolve.",
+      "source": "https://www.youtube.com/watch?v=h4vhk7bvnnM",
+      "views": 30702
     }
   ]
 }
