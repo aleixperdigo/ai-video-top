@@ -1619,6 +1619,31 @@
       "description": "A boy named M. gets a new closet for his bedroom, and it turns out to come from another world. An AI short film by Marcelo Coelho.",
       "source": "https://www.youtube.com/watch?v=1jNeBvIa5tY",
       "views": 262
+    },
+    {
+      "id": "they-came-when-we-left-vosylius",
+      "youtubeId": "pVumNsuZopg",
+      "scifiFantasy": true,
+      "title": "They Came When We Left",
+      "director": "Justinas Vosylius",
+      "tool": "CapCut Video Studio",
+      "date": "2026-10-12",
+      "categories": [
+        "Narrative",
+        "Worldbuilding",
+        "Photorealism",
+        "Character consistency"
+      ],
+      "highlight": "Film Winner · CapCut CRE[AI]TE 2026",
+      "awards": [
+        {
+          "label": "CapCut CRE[AI]TE AI Festival 2026 · Film Winner",
+          "url": "https://capcut.creaite26.com/"
+        }
+      ],
+      "description": "Nilo, a young alien living in an abandoned Italian village, studies what humanity left behind and believes we may return. Subtle acting and slow storytelling over spectacle: scenes generated as roughly 30-second takes, then cut down shot by shot for gestures, eyelines and pauses.",
+      "source": "https://www.youtube.com/watch?v=pVumNsuZopg",
+      "views": 1151
     }
   ]
 }
