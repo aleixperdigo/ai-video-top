@@ -1586,6 +1586,23 @@
       "source": "https://www.youtube.com/watch?v=31-p_UcMgOs",
       "views": 4389005,
       "scifiFantasy": true
+    },
+    {
+      "id": "charlie-boy-bosisio",
+      "youtubeId": "qFF5kZKQLVI",
+      "title": "CHARLIE BOY",
+      "director": "Gabriel Bosisio (written with Camila Cura)",
+      "tool": "Higgsfield",
+      "date": "2026-09-09",
+      "categories": [
+        "Narrative",
+        "Character consistency",
+        "Photorealism"
+      ],
+      "highlight": "Higgsfield Global Film Festival 2026 · entry",
+      "description": "A young soldier on his first mission is trained to surrender his will and become a weapon, until he is confronted with a choice. Images and video made in Higgsfield Cinema Studio, original score and sound effects generated with Suno.",
+      "source": "https://www.youtube.com/watch?v=qFF5kZKQLVI",
+      "views": 361009
     }
   ]
 }
