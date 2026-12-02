@@ -1644,6 +1644,30 @@
       "description": "Nilo, a young alien living in an abandoned Italian village, studies what humanity left behind and believes we may return. Subtle acting and slow storytelling over spectacle: scenes generated as roughly 30-second takes, then cut down shot by shot for gestures, eyelines and pauses.",
       "source": "https://www.youtube.com/watch?v=pVumNsuZopg",
       "views": 1151
+    },
+    {
+      "id": "the-twin-earth-jaiostudios",
+      "youtubeId": "rxEnjG6GjfM",
+      "scifiFantasy": true,
+      "title": "The Twin Earth",
+      "director": "Jaiostudios",
+      "tool": "Kling",
+      "date": "2025-11-18",
+      "categories": [
+        "Worldbuilding",
+        "Aesthetics / Art",
+        "VFX"
+      ],
+      "highlight": "Best Sci-Fi Film · Chroma Awards",
+      "awards": [
+        {
+          "label": "Chroma Awards · Best Sci-Fi Film + Sponsor Award",
+          "url": "https://www.youtube.com/watch?v=rxEnjG6GjfM"
+        }
+      ],
+      "description": "Sci-fi AI animation that won Best Sci-Fi Film and a Sponsor Award at the Chroma Awards. Clips made 100% with Kling from Midjourney frames, upscaled to 4K with Topaz, ElevenLabs voiceover, graded and edited in DaVinci Resolve.",
+      "source": "https://www.youtube.com/watch?v=rxEnjG6GjfM",
+      "views": 3644
     }
   ]
 }
